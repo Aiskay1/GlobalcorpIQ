@@ -108,6 +108,7 @@ input { font-family: inherit; }
 .header-inner {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 40px;
   height: 87px;
 }
@@ -755,28 +756,17 @@ input { font-family: inherit; }
 }
 
 @media (max-width: 860px) {
-  .main-nav, .header-actions { display: none; }
+  .header-inner { flex-wrap: wrap; height: auto; min-height: 87px; }
+  .main-nav, .header-actions { display: none; width: 100%; }
   .nav-toggle { display: flex; }
-  .site-header.open .main-nav {
-    display: flex;
-    flex-direction: column;
-    position: absolute;
-    top: 87px;
-    left: 0;
-    right: 0;
-    background: var(--primary-color);
-    padding: 16px 24px;
-  }
+  .site-header.open .main-nav,
   .site-header.open .header-actions {
     display: flex;
     flex-direction: column;
-    position: absolute;
-    top: calc(87px + 160px);
-    left: 0;
-    right: 0;
     background: var(--primary-color);
-    padding: 0 24px 16px;
   }
+  .site-header.open .main-nav { padding: 16px 24px 8px; }
+  .site-header.open .header-actions { padding: 8px 24px 20px; }
   .testimonial-grid, .service-grid { grid-template-columns: 1fr; }
   .serve-card-body h3 { font-size: 24px; }
   .why-grid { grid-template-columns: 1fr 1fr; }
