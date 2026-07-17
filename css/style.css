@@ -486,8 +486,8 @@ input { font-family: inherit; }
   z-index: 1;
   top: 28px;
   right: 32px;
-  background: rgba(255,255,255,0.44);
-  backdrop-filter: blur(4px);
+  background: rgba(15, 34, 40, 0.6);
+  backdrop-filter: blur(6px);
   border-radius: 22px;
   padding: 28px 26px;
   max-width: 360px;
@@ -788,7 +788,10 @@ input { font-family: inherit; }
   .testimonial-rating { position: absolute; bottom: 16px; left: 16px; z-index: 1; }
   .testimonial-feature { min-height: 460px; }
   .steps-layout { flex-direction: column; }
-  .cta-banner { min-height: 420px; }
+  .steps-graphic { flex: 0 0 auto; width: 100%; min-width: 0; }
+  .cta-banner { min-height: 420px; padding-top: 24px; }
+  .cta-graphic { width: min(80%, 500px); }
+  .cta-content { margin-top: 150px; }
 }
 
 /* ===== For Buyers page ===== */
