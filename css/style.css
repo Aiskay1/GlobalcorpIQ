@@ -792,3 +792,234 @@ input { font-family: inherit; }
   .steps-layout { flex-direction: column; }
   .cta-banner { min-height: 420px; }
 }
+
+/* ===== For Buyers page ===== */
+.buyers-hero { padding: 64px 0 48px; }
+.buyers-hero-content {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  text-align: left;
+}
+.buyers-hero-text {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.buyers-hero-text h1 {
+  font-size: clamp(32px, 4.2vw, 58px);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--write-up-inverse);
+  margin: 0;
+}
+.buyers-hero-text .hero-subtext { margin: 0; max-width: 520px; text-align: left; }
+.buyers-hero-image {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 480px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+}
+
+.trust-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+}
+.trust-avatars { display: flex; }
+.trust-avatars img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--stroke);
+  margin-left: -14px;
+}
+.trust-avatars img:first-child { margin-left: 0; }
+.trust-text { display: flex; flex-direction: column; color: var(--write-up-inverse-2); }
+.trust-text strong { font-size: 20px; font-weight: 400; color: var(--write-up-inverse-2); }
+.trust-text span { font-size: 16px; }
+
+/* Solutions grid */
+.solutions-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--card-color);
+  padding: 16px;
+  border-radius: 16px;
+}
+.solutions-row { display: flex; gap: 16px; align-items: stretch; }
+.solution-card {
+  background: #fff;
+  border-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 32%;
+}
+.solution-card img:not(.solution-card-side-image) {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+.solution-card-text { padding: 16px 20px 20px; }
+.solution-card-text h4 { margin: 0 0 8px; font-size: 22px; font-weight: 500; color: var(--write-up-primary); }
+.solution-card-text p { margin: 0; font-size: 15px; color: var(--write-up-primary-2); }
+
+.solution-card-dark {
+  flex: 1 1 60%;
+  position: relative;
+  background: var(--primary-color);
+  min-height: 320px;
+  overflow: hidden;
+}
+.solution-card-dark .solution-card-text { position: relative; z-index: 1; padding: 24px; max-width: 300px; }
+.solution-card-dark .solution-card-text h4 { color: var(--write-up-inverse); }
+.solution-card-dark .solution-card-text p { color: var(--write-up-inverse-2); }
+.solution-card-dark .solution-card-side-image {
+  position: absolute;
+  right: -40px;
+  bottom: -20px;
+  width: 60%;
+  max-width: 420px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.solution-card-wide {
+  flex: 1 1 50%;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+.solution-card-wide .solution-card-text { flex: 1 1 45%; padding: 24px; }
+.solution-card-wide .solution-card-side-image {
+  flex: 1 1 55%;
+  width: 100%;
+  height: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+/* Numbered steps (for-buyers variant) */
+.numbered-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+  margin: 0 0 0 auto;
+}
+.numbered-steps li {
+  background: linear-gradient(180deg, #f5fdff, #f7f7f7 97%);
+  border-radius: 4px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.numbered-step-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.step-tag-outline {
+  background: var(--background-tint);
+  border: 1px solid var(--secondary);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+.step-number { font-size: 34px; font-weight: 600; }
+.numbered-step-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.numbered-step-card h4 { margin: 0; font-size: 22px; font-weight: 500; }
+.numbered-step-card p { margin: 0; font-size: 16px; color: var(--body-write-up); }
+
+/* Who can use */
+.who-can-use-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.who-can-use-head .why-intro { flex: 1 1 380px; }
+.who-can-use-head > p { flex: 1 1 320px; color: var(--body-write-up); font-size: 16px; margin: 0; }
+.who-can-use-body { display: flex; gap: 20px; align-items: stretch; }
+.who-can-use-image { flex: 0 0 32%; border-radius: 8px; overflow: hidden; }
+.who-can-use-image img { width: 100%; height: 100%; object-fit: cover; }
+.who-can-use-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Engagement banner */
+.engagement-banner {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+.engagement-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.engagement-card {
+  position: relative;
+  z-index: 1;
+  margin: 32px 40px;
+  background: #000;
+  border-radius: 14px;
+  padding: 32px 24px;
+  max-width: 380px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.engagement-card h3 { margin: 0; font-size: 24px; font-weight: 500; }
+.engagement-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.engagement-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 16px; }
+.engagement-list .icon { color: var(--secondary); flex-shrink: 0; margin-top: 1px; }
+
+@media (max-width: 960px) {
+  .solutions-row { flex-direction: column; }
+  .solution-card { flex: 1 1 auto; }
+  .solution-card-wide { flex-direction: column; }
+  .who-can-use-body { flex-direction: column; }
+  .who-can-use-image { flex: 0 0 auto; height: 260px; }
+}
+
+@media (max-width: 860px) {
+  .buyers-hero-content { flex-direction: column; }
+  .numbered-steps { margin: 0 auto; }
+}
+
+@media (max-width: 600px) {
+  .who-can-use-grid { grid-template-columns: 1fr; }
+  .engagement-card { margin: 16px; padding: 24px 20px; }
+}
