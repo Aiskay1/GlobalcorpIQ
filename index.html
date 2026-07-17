@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlobalCorpIQ — Compliance-first marketplace for verified corporate services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="icon-seal-check" viewBox="0 0 24 24"><path d="M12 2 3 5.5v6c0 5.2 3.8 9.9 9 11 5.2-1.1 9-5.8 9-11v-6L12 2Zm-1.4 14.4-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7Z"/></symbol>
+  <symbol id="icon-shield-check" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.1 14.5-3.6-3.6 1.4-1.4 2.2 2.2 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+  <symbol id="icon-files" viewBox="0 0 24 24"><path d="M7 3h8l4 4v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm7 1.5V8h3.5L14 4.5ZM8 12h8v1.5H8V12Zm0 3.5h8V17H8v-1.5Z"/></symbol>
+  <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 20V4h2v14h14v2H4Zm3-3v-6h2v6H7Zm4 0V9h2v8h-2Zm4 0v-4h2v4h-2Zm4 0V6h2v11h-2Z"/></symbol>
+  <symbol id="icon-globe" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 8h-3.02a15.6 15.6 0 0 0-1.3-5.24A8.03 8.03 0 0 1 18.9 10ZM12 4.1c.86 1.2 1.6 3.14 1.9 5.9h-3.8c.3-2.76 1.04-4.7 1.9-5.9ZM9.42 4.76A15.6 15.6 0 0 0 8.12 10H5.1a8.03 8.03 0 0 1 4.32-5.24ZM5.1 12h3.02c.13 1.9.58 3.68 1.3 5.24A8.03 8.03 0 0 1 5.1 12Zm5.02 0h3.8c-.3 2.76-1.04 4.7-1.9 5.9-.86-1.2-1.6-3.14-1.9-5.9Zm4.46 5.24c.72-1.56 1.17-3.34 1.3-5.24h3.02a8.03 8.03 0 0 1-4.32 5.24Z"/></symbol>
+  <symbol id="icon-shield-lock" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 8a1.5 1.5 0 0 1 1.5 1.5V13a1.5 1.5 0 0 1-3 0v-1.5A1.5 1.5 0 0 1 12 10Zm-2.5-1.5V10h5V8.5a2.5 2.5 0 0 0-5 0Z"/></symbol>
+  <symbol id="icon-minus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="icon-plus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.6h2.5l.4-3H13.5V8.4c0-.9.24-1.5 1.55-1.5H16.5V4.2C16.2 4.16 15.2 4 14 4c-2.5 0-4.1 1.5-4.1 4.3v2.1H7.4v3h2.5V21h3.6Z"/></symbol>
+  <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1"/></symbol>
+  <symbol id="icon-youtube" viewBox="0 0 24 24"><path d="M22 12s0-3.2-.4-4.7a2.7 2.7 0 0 0-1.9-1.9C18.2 5 12 5 12 5s-6.2 0-7.7.4A2.7 2.7 0 0 0 2.4 7.3C2 8.8 2 12 2 12s0 3.2.4 4.7a2.7 2.7 0 0 0 1.9 1.9C5.8 19 12 19 12 19s6.2 0 7.7-.4a2.7 2.7 0 0 0 1.9-1.9c.4-1.5.4-4.7.4-4.7Zm-11.9 3V9l5.2 3-5.2 3Z"/></symbol>
+  <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 20h-3.37v-5.93c0-1.41-.03-3.23-1.97-3.23-1.97 0-2.27 1.54-2.27 3.13V20H9.46V8.5h3.24v1.57h.05c.45-.85 1.56-1.75 3.2-1.75 3.43 0 4.06 2.25 4.06 5.19V20Z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/images/logo-mark.svg" alt="" class="logo-mark" width="28" height="33">
+      <span>GlobalCorpIQ</span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="for-buyers.html">For Buyers</a>
+      <a href="for-nominee.html">For Nominee</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn btn-ghost">Sign in</a>
+      <a href="#" class="btn btn-primary">Get Started <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <h1>A compliance first marketplace for verified corporate services.</h1>
+      <p class="hero-subtext">Buy and manage nominee director services, shelf companies, and registered addresses online with identity verification, automated documentation, and compliance built in from day one.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary">View Marketplace <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></a>
+        <a href="for-nominee.html" class="btn btn-outline">Become a nominee director</a>
+      </div>
+      <div class="hero-badges">
+        <span><svg class="icon" width="20" height="20"><use href="#icon-seal-check"/></svg> Verified Listings</span>
+        <span><svg class="icon" width="20" height="20"><use href="#icon-shield-check"/></svg> Compliance Built In</span>
+        <span><svg class="icon" width="20" height="20"><use href="#icon-files"/></svg> Automated Documentation</span>
+      </div>
+      <div class="hero-image">
+        <img src="assets/images/hero-dashboard.png" alt="GlobalCorpIQ platform dashboard preview">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Who we serve</span>
+        <h2>Everything the platform supports for suppliers and buyers</h2>
+        <p>GlobalCorpIQ is a two-sided marketplace. Whether you list services or source them, every feature is built around verified credentials, written agreements, and documented beneficial ownership.</p>
+      </div>
+
+      <div class="serve-grid">
+        <article class="serve-card">
+          <div class="serve-card-body">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Buyers</span>
+            <h3>Establish your UK footprint</h3>
+            <p>International founders and businesses accessing compliant UK infrastructure through one unified platform.</p>
+            <div class="pill-grid">
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Hire verified UK directors</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Buy shelf companies instantly</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Get UK virtual addresses</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Manage all documents online</span>
+            </div>
+            <a href="for-buyers.html" class="btn btn-primary">More Info <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></a>
+          </div>
+          <div class="serve-card-image">
+            <img src="assets/images/buyer-photo.jpg" alt="Corporate employees reviewing transactional information">
+          </div>
+        </article>
+
+        <article class="serve-card">
+          <div class="serve-card-body">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Nominee Directors</span>
+            <h3>Join the verified director network</h3>
+            <p>UK resident professionals earning through compliant corporate representation for vetted international clients.</p>
+            <div class="pill-grid">
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Build your director profile</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Earn through representation</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Hire verified UK directors</span>
+              <span class="pill"><svg class="icon" width="18" height="18"><use href="#icon-seal-check"/></svg> Full legal protection included</span>
+            </div>
+            <a href="for-nominee.html" class="btn btn-primary">More Info <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></a>
+          </div>
+          <div class="serve-card-image">
+            <img src="assets/images/nominee-photo.jpg" alt="Corporate employee reviewing information">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> What</span>
+        <h2 class="what-heading">Access Business Infrastructure for Modern Global Companies, with verified nominee directors, ready-made companies, <span class="muted">and premium business addresses through one secure and compliant platform.</span></h2>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <img src="assets/images/service-nominee.png" alt="Nominee director illustration">
+          <div class="service-card-text">
+            <h4>Nominee Directors</h4>
+            <p>Find trusted professionals ready to support your business needs.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="assets/images/service-shelf.png" alt="Shelf companies illustration">
+          <div class="service-card-text">
+            <h4>Shelf Companies</h4>
+            <p>Choose from ready-made companies to accelerate your setup process</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="assets/images/service-address.png" alt="Virtual addresses illustration">
+          <div class="service-card-text">
+            <h4>Virtual Addresses</h4>
+            <p>Establish a professional business presence with ease.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> How the platform works</span>
+        <h2>From signup to signed agreement in four steps</h2>
+        <p>We've designed the onboarding flow to be fast, instructional, and compliance-first at each stage.</p>
+      </div>
+
+      <div class="steps-layout">
+        <div class="steps-graphic">
+          <img src="assets/images/steps-graphic.png" alt="Platform workflow preview">
+        </div>
+        <ol class="steps-list">
+          <li>
+            <span class="step-tag">Step one</span>
+            <h4>Choose a path</h4>
+            <p>Select whether you're looking to access services or provide them through the platform.</p>
+          </li>
+          <li>
+            <span class="step-tag">Step two</span>
+            <h4>Get verified</h4>
+            <p>Complete the necessary checks to ensure a secure and trusted experience.</p>
+          </li>
+          <li>
+            <span class="step-tag">Step three</span>
+            <h4>Start using services</h4>
+            <p>Access the tools and services you need to move your business forward.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY GLOBALCORPIQ -->
+  <section class="section">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-intro">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Why Globalcorp IQ</span>
+          <h2>Designed Around Trust and Efficiency</h2>
+          <p>The global nominee director market was informal. GlobalCorpIQ adds structure, compliance, and transparency.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><svg class="icon" width="28" height="28"><use href="#icon-seal-check"/></svg></div>
+          <h4>Verified Marketplace</h4>
+          <p>Listings undergo structured verification before going live.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg class="icon" width="28" height="28"><use href="#icon-files"/></svg></div>
+          <h4>Automated Documentation</h4>
+          <p>Generate and manage contracts digitally, end-to-end.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg class="icon" width="28" height="28"><use href="#icon-shield-lock"/></svg></div>
+          <h4>Governed Privacy</h4>
+          <p>Sensitive information revealed only at appropriate workflow stages.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg class="icon" width="28" height="28"><use href="#icon-chart"/></svg></div>
+          <h4>Compliance Monitoring</h4>
+          <p>Track ongoing requirements and renewal obligations</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg class="icon" width="28" height="28"><use href="#icon-globe"/></svg></div>
+          <h4>Global Scalability</h4>
+          <p>Manage hundreds to thousands of entities with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="container">
+      <div class="testimonial-head">
+        <div class="why-intro">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Proof points</span>
+          <h2>Trusted by businesses and professionals alike</h2>
+        </div>
+        <p>Hear from the buyers and service providers who rely on our platform to simplify corporate processes, save time, and operate with confidence.</p>
+      </div>
+
+      <div class="testimonial-feature">
+        <img src="assets/images/testimonial-bg.jpg" alt="GlobalCorpIQ client at work">
+        <div class="testimonial-feature-card">
+          <p>“GlobalCorpIQ simplified what used to take weeks of back-and-forth with formation agents. Everything is documented and audit-ready.”</p>
+          <div class="testimonial-person">
+            <img src="assets/images/avatar-1.jpg" alt="">
+            <div>
+              <strong>Richard Myers</strong>
+              <span>Head of product, Orkmand</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-rating">
+          <span class="rating-number">4.9</span>
+          <span>Based on 45 reviews</span>
+        </div>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>“GlobalCorpIQ simplified what used to take weeks of back-and-forth with formation agents. Everything is documented and audit-ready.”</p>
+          <div class="testimonial-person">
+            <img src="assets/images/avatar-2.jpg" alt="">
+            <div>
+              <strong>Richard Myers</strong>
+              <span>Head of product, Orkmand</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>“GlobalCorpIQ simplified what used to take weeks of back-and-forth with formation agents. Everything is documented and audit-ready.”</p>
+          <div class="testimonial-person">
+            <img src="assets/images/avatar-3.jpg" alt="">
+            <div>
+              <strong>Richard Myers</strong>
+              <span>Head of product, Orkmand</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>“GlobalCorpIQ simplified what used to take weeks of back-and-forth with formation agents. Everything is documented and audit-ready.”</p>
+          <div class="testimonial-person">
+            <img src="assets/images/avatar-4.jpg" alt="">
+            <div>
+              <strong>Richard Myers</strong>
+              <span>Head of product, Orkmand</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-box"><strong>100+</strong><span>Businesses Supported</span></div>
+        <div class="stat-box"><strong>200+</strong><span>Verified Professionals</span></div>
+        <div class="stat-box"><strong>200+</strong><span>Happy Customers</span></div>
+        <div class="stat-box"><strong>98%</strong><span>Completion rate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-head center">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> FAQs</span>
+        <h2>Have questions? We've got answers.</h2>
+      </div>
+
+      <div class="faq-panel">
+        <div class="faq-tabs" role="tablist">
+          <button class="faq-tab active" role="tab" aria-selected="true" data-tab="general">General</button>
+          <button class="faq-tab" role="tab" aria-selected="false" data-tab="buyer">Buyer</button>
+          <button class="faq-tab" role="tab" aria-selected="false" data-tab="nominee">Nominee Director</button>
+        </div>
+
+        <div class="faq-list" data-panel="general">
+          <div class="faq-item open">
+            <button class="faq-question">
+              <span>What services are available on the platform?</span>
+              <svg class="icon faq-icon-minus" width="24" height="24"><use href="#icon-minus"/></svg>
+              <svg class="icon faq-icon-plus" width="24" height="24"><use href="#icon-plus"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Buyers can access a range of corporate services, including nominee directors, ready-to-use shelf companies, and virtual addresses, all designed to support smooth business operations and legal compliance.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How does identity verification work?</span>
+              <svg class="icon faq-icon-minus" width="24" height="24"><use href="#icon-minus"/></svg>
+              <svg class="icon faq-icon-plus" width="24" height="24"><use href="#icon-plus"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Every user completes an identity and compliance check before any listing goes live, so both buyers and providers can transact with confidence.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is my information kept private?</span>
+              <svg class="icon faq-icon-minus" width="24" height="24"><use href="#icon-minus"/></svg>
+              <svg class="icon faq-icon-plus" width="24" height="24"><use href="#icon-plus"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Sensitive information is only revealed at the appropriate stage of a workflow, and is governed by strict access controls throughout.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What documents will I need to provide?</span>
+              <svg class="icon faq-icon-minus" width="24" height="24"><use href="#icon-minus"/></svg>
+              <svg class="icon faq-icon-plus" width="24" height="24"><use href="#icon-plus"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>You'll typically need proof of identity and proof of address; specific requirements depend on the service and are shown during onboarding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+        <img src="assets/images/cta-graphic.png" alt="" class="cta-graphic">
+        <div class="cta-content">
+          <h2>Ready to get started?</h2>
+          <p>Whether you're looking for trusted corporate services or want to offer your expertise, everything you need is just a few clicks away.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary">View Marketplace <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></a>
+            <a href="for-nominee.html" class="btn btn-outline">Become a nominee director</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <a href="index.html" class="logo footer-logo">
+      <img src="assets/images/logo-mark-large.svg" alt="" width="48" height="57">
+      <span>GlobalCorpIQ</span>
+    </a>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="index.html">Home</a>
+        <a href="for-buyers.html">For Buyers</a>
+        <a href="for-nominee.html">For Nominee</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Terms for services</a>
+        <a href="#">Privacy policy</a>
+      </div>
+      <div class="footer-col newsletter">
+        <h5>Subscribe to news letter</h5>
+        <p class="fine-print">By signing up I agree to the <a href="#">terms</a> and <a href="#">privacy policy</a></p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter email" required aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Submit <svg class="icon" width="18" height="18"><use href="#icon-arrow-right"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-watermark" aria-hidden="true">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <span>GlobalCorp IQ</span>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; 2026 GlobalCorpIQ. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#" aria-label="Facebook"><svg class="icon" width="20" height="20"><use href="#icon-facebook"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg class="icon" width="20" height="20"><use href="#icon-instagram"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg class="icon" width="20" height="20"><use href="#icon-youtube"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg class="icon" width="20" height="20"><use href="#icon-linkedin"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
