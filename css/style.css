@@ -909,13 +909,13 @@ input { font-family: inherit; }
   object-fit: contain;
 }
 
-/* Numbered steps (for-buyers variant) */
+/* Numbered steps (for-buyers variant) — overlapping sticky stack */
 .numbered-steps {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 40px;
   max-width: 600px;
-  margin: 0 0 0 auto;
+  margin: 0 auto;
 }
 .numbered-steps li {
   background: linear-gradient(180deg, #f5fdff, #f7f7f7 97%);
@@ -923,8 +923,16 @@ input { font-family: inherit; }
   padding: 16px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 16px;
+  height: 293px;
+  position: sticky;
+  box-shadow: 0 24px 48px rgba(20, 40, 45, 0.18);
 }
+.numbered-steps li:nth-child(1) { top: 103px; z-index: 1; }
+.numbered-steps li:nth-child(2) { top: 127px; z-index: 2; }
+.numbered-steps li:nth-child(3) { top: 151px; z-index: 3; }
+.numbered-steps li:nth-child(4) { top: 175px; z-index: 4; }
 .numbered-step-top {
   display: flex;
   align-items: flex-start;
@@ -945,9 +953,14 @@ input { font-family: inherit; }
   display: flex;
   flex-direction: column;
   gap: 8px;
+  overflow-y: auto;
 }
 .numbered-step-card h4 { margin: 0; font-size: 22px; font-weight: 500; }
 .numbered-step-card p { margin: 0; font-size: 16px; color: var(--body-write-up); }
+
+@media (max-width: 860px) {
+  .numbered-steps li { position: static; box-shadow: none; height: auto; }
+}
 
 /* Who can use */
 .who-can-use-head {
