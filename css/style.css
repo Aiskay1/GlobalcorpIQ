@@ -468,7 +468,7 @@ input { font-family: inherit; }
   margin-bottom: 32px;
   min-height: 480px;
 }
-.testimonial-feature img {
+.testimonial-feature > img {
   position: absolute;
   inset: 0;
   width: 100%;
