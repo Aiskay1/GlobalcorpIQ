@@ -888,10 +888,12 @@ input { font-family: inherit; }
 .solution-card-dark .solution-card-text p { color: var(--write-up-inverse-2); }
 .solution-card-dark .solution-card-side-image {
   position: absolute;
-  right: -40px;
-  bottom: -20px;
-  width: 60%;
-  max-width: 420px;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 55%;
+  max-width: 400px;
+  border-radius: 8px;
   z-index: 0;
   pointer-events: none;
 }
@@ -1029,6 +1031,15 @@ input { font-family: inherit; }
   .solution-card { flex: 1 1 auto; }
   .solution-card-wide { flex-direction: column; height: auto; }
   .solution-card-wide .solution-card-side-image { height: 220px; }
+  .solution-card-dark { padding-bottom: 200px; }
+  .solution-card-dark .solution-card-side-image {
+    right: 50%;
+    top: auto;
+    bottom: 20px;
+    transform: translateX(50%);
+    width: 80%;
+    max-width: 320px;
+  }
   .who-can-use-body { flex-direction: column; }
   .who-can-use-image { flex: 0 0 auto; height: 260px; }
 }
