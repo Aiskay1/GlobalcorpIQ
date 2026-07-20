@@ -880,7 +880,7 @@ input { font-family: inherit; }
   flex: 1 1 60%;
   position: relative;
   background: var(--primary-color);
-  min-height: 320px;
+  min-height: 356px;
   overflow: hidden;
 }
 .solution-card-dark .solution-card-text { position: relative; z-index: 1; padding: 24px; max-width: 300px; }
@@ -888,12 +888,15 @@ input { font-family: inherit; }
 .solution-card-dark .solution-card-text p { color: var(--write-up-inverse-2); }
 .solution-card-dark .solution-card-side-image {
   position: absolute;
-  right: 24px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 55%;
-  max-width: 400px;
+  right: 3.5%;
+  top: 22px;
+  bottom: 18px;
+  width: 58%;
+  max-width: 488px;
+  height: auto;
   border-radius: 8px;
+  object-fit: contain;
+  object-position: top;
   z-index: 0;
   pointer-events: none;
 }
@@ -1031,7 +1034,7 @@ input { font-family: inherit; }
   .solution-card { flex: 1 1 auto; }
   .solution-card-wide { flex-direction: column; height: auto; }
   .solution-card-wide .solution-card-side-image { height: 220px; }
-  .solution-card-dark { padding-bottom: 200px; }
+  .solution-card-dark { padding-bottom: 200px; min-height: 0; }
   .solution-card-dark .solution-card-side-image {
     right: 50%;
     top: auto;
@@ -1039,6 +1042,8 @@ input { font-family: inherit; }
     transform: translateX(50%);
     width: 80%;
     max-width: 320px;
+    height: auto;
+    object-position: center;
   }
   .who-can-use-body { flex-direction: column; }
   .who-can-use-image { flex: 0 0 auto; height: 260px; }
